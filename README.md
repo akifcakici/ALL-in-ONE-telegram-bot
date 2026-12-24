@@ -1,4 +1,4 @@
-# Codex Telegram Bot
+# Control
 
 Windows bilgisayarınızdaki Codex hesaplarının kalan kotalarını telefonunuzdan takip edin. Aktif hesabın beş saatlik veya haftalık kotası dolduğunda bot Telegram üzerinden haber verir ve kullanılabilir bir hesap önerir. Hangi hesaba geçeceğinizi siz seçersiniz.
 
